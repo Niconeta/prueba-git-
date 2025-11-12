@@ -1,0 +1,15 @@
+# Lista rápida de comandos
+
+init
+status
+add
+commit
+log
+branch
+switch
+merge
+rebase
+stash
+remote
+push
+pull

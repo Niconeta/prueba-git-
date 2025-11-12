@@ -1,0 +1,8 @@
+# Ignora archivos comunes de desarrollo
+node_modules/
+dist/
+bin/
+obj/
+*.log
+*.user
+*.suo
